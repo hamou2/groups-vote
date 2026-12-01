@@ -1,0 +1,41 @@
+{
+  "name": "AdminSession",
+  "type": "object",
+  "properties": {
+    "admin_id": {
+      "type": "string"
+    },
+    "token_hash": {
+      "type": "string"
+    },
+    "expires_at_ms": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "admin_id",
+    "token_hash"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

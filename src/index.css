@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 200 45% 97%;
+    --foreground: 214 45% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 214 45% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 45% 15%;
+    --primary: 214 62% 20%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 187 55% 94%;
+    --secondary-foreground: 214 55% 22%;
+    --muted: 200 32% 94%;
+    --muted-foreground: 214 16% 45%;
+    --accent: 178 60% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 355 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 158 62% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 32 88% 48%;
+    --warning-foreground: 30 60% 12%;
+    --border: 203 26% 88%;
+    --input: 203 26% 86%;
+    --ring: 178 60% 40%;
+    --radius: 1rem;
+    --avatar-male: 205 68% 38%;
+    --avatar-female: 339 56% 55%;
+    --font-heading: 'Cairo', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Cairo', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Tajawal', 'Cairo', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --chart-1: 214 62% 40%;
+    --chart-2: 178 60% 40%;
+    --chart-3: 200 45% 60%;
+    --chart-4: 32 88% 60%;
+    --chart-5: 339 56% 62%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 214 30% 26%;
+    --sidebar-primary: 214 62% 20%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 32% 94%;
+    --sidebar-accent-foreground: 214 45% 15%;
+    --sidebar-border: 203 26% 88%;
+    --sidebar-ring: 178 60% 40%;
+  }
+
+  .dark {
+    --background: 214 45% 9%;
+    --foreground: 200 40% 96%;
+    --card: 214 42% 13%;
+    --card-foreground: 200 40% 96%;
+    --popover: 214 42% 13%;
+    --popover-foreground: 200 40% 96%;
+    --primary: 178 60% 46%;
+    --primary-foreground: 214 60% 12%;
+    --secondary: 214 32% 20%;
+    --secondary-foreground: 200 40% 96%;
+    --muted: 214 32% 20%;
+    --muted-foreground: 203 20% 68%;
+    --accent: 178 55% 42%;
+    --accent-foreground: 214 60% 12%;
+    --destructive: 355 65% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 158 55% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 32 80% 54%;
+    --warning-foreground: 30 60% 12%;
+    --border: 214 28% 22%;
+    --input: 214 28% 22%;
+    --ring: 178 60% 46%;
+    --avatar-male: 205 62% 44%;
+    --avatar-female: 339 52% 58%;
+    --chart-1: 200 70% 55%;
+    --chart-2: 178 60% 50%;
+    --chart-3: 214 40% 60%;
+    --chart-4: 32 80% 60%;
+    --chart-5: 339 60% 62%;
+    --sidebar-background: 214 42% 13%;
+    --sidebar-foreground: 200 40% 96%;
+    --sidebar-primary: 178 60% 46%;
+    --sidebar-primary-foreground: 214 60% 12%;
+    --sidebar-accent: 214 32% 20%;
+    --sidebar-accent-foreground: 200 40% 96%;
+    --sidebar-border: 214 28% 22%;
+    --sidebar-ring: 178 60% 46%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+
+  input,
+  button,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}

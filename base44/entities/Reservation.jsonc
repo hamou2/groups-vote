@@ -1,0 +1,60 @@
+{
+  "name": "Reservation",
+  "type": "object",
+  "properties": {
+    "poll_id": {
+      "type": "string"
+    },
+    "department_id": {
+      "type": "string"
+    },
+    "participant_id": {
+      "type": "string"
+    },
+    "sequence": {
+      "type": "number"
+    },
+    "reserved_at": {
+      "type": "string"
+    },
+    "reserved_at_ms": {
+      "type": "number"
+    },
+    "changed_at": {
+      "type": "string"
+    },
+    "changed_at_ms": {
+      "type": "number"
+    },
+    "is_admin": {
+      "type": "boolean",
+      "default": false
+    },
+    "admin_label": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "poll_id",
+    "department_id",
+    "participant_id"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

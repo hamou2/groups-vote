@@ -1,0 +1,71 @@
+{
+  "name": "AdminUser",
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string"
+    },
+    "group": {
+      "type": "string",
+      "enum": [
+        "1A",
+        "1B",
+        "1C",
+        "2A",
+        "2B",
+        "2C",
+        "3A",
+        "3B",
+        "3C",
+        "4A",
+        "4B",
+        "4C"
+      ]
+    },
+    "password_hash": {
+      "type": "string"
+    },
+    "salt": {
+      "type": "string"
+    },
+    "must_change_password": {
+      "type": "boolean",
+      "default": true
+    },
+    "failed_attempts": {
+      "type": "number",
+      "default": 0
+    },
+    "locked_until_ms": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "username",
+    "password_hash",
+    "salt"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

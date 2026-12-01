@@ -1,0 +1,62 @@
+{
+  "name": "AdminLoginLog",
+  "type": "object",
+  "properties": {
+    "admin_id": {
+      "type": "string"
+    },
+    "admin_username": {
+      "type": "string"
+    },
+    "group": {
+      "type": "string"
+    },
+    "at_iso": {
+      "type": "string"
+    },
+    "ip": {
+      "type": "string"
+    },
+    "device": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "user_agent": {
+      "type": "string"
+    },
+    "success": {
+      "type": "boolean",
+      "default": true
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "at_iso"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

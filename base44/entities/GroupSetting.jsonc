@@ -1,0 +1,75 @@
+{
+  "name": "GroupSetting",
+  "type": "object",
+  "properties": {
+    "group": {
+      "type": "string",
+      "enum": [
+        "1A",
+        "1B",
+        "1C",
+        "2A",
+        "2B",
+        "2C",
+        "3A",
+        "3B",
+        "3C",
+        "4A",
+        "4B",
+        "4C"
+      ],
+      "enumColors": [
+        "blue",
+        "blue",
+        "blue",
+        "purple",
+        "purple",
+        "purple",
+        "green",
+        "green",
+        "green",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    },
+    "registration_open": {
+      "type": "boolean",
+      "default": true
+    },
+    "join_code": {
+      "type": "string"
+    },
+    "closed_at": {
+      "type": "string"
+    },
+    "closed_by": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "group"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

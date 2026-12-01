@@ -1,0 +1,75 @@
+{
+  "name": "RosterPerson",
+  "type": "object",
+  "properties": {
+    "schedule_id": {
+      "type": "string"
+    },
+    "participant_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "high"
+      ],
+      "enumColors": [
+        "gray",
+        "green"
+      ],
+      "default": "normal"
+    },
+    "prev_satisfaction": {
+      "type": "number",
+      "default": 0
+    },
+    "preferred_shift": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "order": {
+      "type": "number",
+      "default": 0
+    },
+    "allow_extra_shifts": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_expat": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "schedule_id",
+    "name"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Participant",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string"
+    },
+    "group": {
+      "type": "string",
+      "enum": [
+        "1A",
+        "1B",
+        "1C",
+        "2A",
+        "2B",
+        "2C",
+        "3A",
+        "3B",
+        "3C",
+        "4A",
+        "4B",
+        "4C"
+      ]
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "male",
+        "female"
+      ]
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "personal_code": {
+      "type": "string"
+    },
+    "recovery_code": {
+      "type": "string"
+    },
+    "password_hash": {
+      "type": "string"
+    },
+    "password_salt": {
+      "type": "string"
+    },
+    "last_attempt_ms": {
+      "type": "number"
+    },
+    "last_seen_at": {
+      "type": "string"
+    },
+    "deleted_at": {
+      "type": "string"
+    },
+    "deleted_by": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "full_name",
+    "gender"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

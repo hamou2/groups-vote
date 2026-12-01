@@ -1,0 +1,108 @@
+{
+  "name": "RosterSettings",
+  "type": "object",
+  "properties": {
+    "schedule_id": {
+      "type": "string"
+    },
+    "group": {
+      "type": "string"
+    },
+    "days_count": {
+      "type": "number",
+      "default": 30
+    },
+    "codes": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "shifts_per_person": {
+      "type": "number",
+      "default": 12
+    },
+    "max_consecutive": {
+      "type": "number",
+      "default": 3
+    },
+    "rest_after_night": {
+      "type": "boolean",
+      "default": true
+    },
+    "max_per_code": {
+      "type": "number",
+      "default": 8
+    },
+    "weekend_days": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "weekend_effect": {
+      "type": "string",
+      "enum": [
+        "none",
+        "reduced",
+        "normal"
+      ],
+      "enumColors": [
+        "gray",
+        "yellow",
+        "green"
+      ],
+      "default": "none"
+    },
+    "weekend_coverage": {
+      "type": "object"
+    },
+    "default_coverage": {
+      "type": "object"
+    },
+    "holidays": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "coverage": {
+      "type": "object"
+    },
+    "signers": {
+      "type": "object"
+    },
+    "flexibility": {
+      "type": "object"
+    },
+    "wish_target": {
+      "type": "number",
+      "default": 75
+    }
+  },
+  "required": [
+    "schedule_id"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
